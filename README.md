@@ -108,7 +108,7 @@ Open an issue with the details below. Listing is free.
 
 ## Add or correct a company
 
-[Open an issue](../../issues) or send a pull request with:
+[Open an issue](https://github.com/kashifhameedmba/lahore-software-houses/issues) or send a pull request with:
 
 - Company name and website
 - Main work, in under ten words
