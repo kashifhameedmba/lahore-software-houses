@@ -37,7 +37,7 @@ A checked list of software houses in Lahore, Pakistan, with each company's websi
 | [Devsinc](https://www.devsinc.com) | Application engineering, AI, data and cloud | Ghazi Road | Site |
 | [Ebryx](https://www.ebryx.com) | Managed cybersecurity | – | P@SHA |
 | [InvoZone](https://invozone.com) | Staff augmentation and software development | Johar Town | Site |
-| [IT Services Lahore](https://itserviceslahore.com/software-house-in-lahore/) ([LinkedIn](https://www.linkedin.com/company/it-services-pakistan/)) | Websites, WooCommerce, custom web apps, SEO and IT support | Marghzar Society, off Multan Road | Site |
+| [IT Services Lahore](https://itserviceslahore.com/software-house-in-lahore/) ([LinkedIn](https://www.linkedin.com/company/it-services-lahore/)) | Websites, WooCommerce, custom web apps, SEO and IT support | Marghzar Society, off Multan Road | Site |
 | [Kualitatem](https://www.kualitatem.com) | Software testing and QA | – | P@SHA |
 | [Mindstorm Studios](https://mindstormstudios.com) | Mobile games | – | P@SHA |
 | [NETSOL Technologies](https://netsoltech.com) | Asset finance and leasing software | – | P@SHA |
